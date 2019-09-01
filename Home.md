@@ -26,22 +26,26 @@ It is possible to make tablespace temporarily unavailable by making it off-line 
 
                                         
 **Segments**
+
 Data into table spaces comes in the form of segments. 
 Example Table is a segment
 
 An Oracle database requires up to 4 types of segments
 
-	Data segments			It is used to store data of tables      
-	Index Segments 			Used to store indexes
-	Rollback segments			Undo information is stored
-	Temporary segments                   Oracle stores Temporary tables
-
-
+1. Data segments ==>It is used to store data of tables
+2. Index Segments ==>Used to store indexes
+3. Rollback segments ==>Undo information is stored
+4. Temporary segments ==>Oracle stores Temporary tables
 
 **Extents**
+
 The storage space is allocated to segments is in the form of Extents. Each Tablespace contains 65536 data files N number of such Table spaces creates a database. An extent is made with in a data file. N Number of continuous db blocks makes up an Extent.
 
 **Blocks**
+
+
+**oracle database architecture**
+
 
 
 
