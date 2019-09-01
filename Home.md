@@ -11,10 +11,10 @@ Oracle server manages data in the database. Users access Oracle server using SQL
 
 Logical Structure is independent of Physical structure. Each Oracle database contains the following components.
 
-	Tablespaces
-	Segments
-	Extents
-	Blocks
+1. Tablespaces
+2. Segments
+3. Extents
+4. Blocks
 
 **Tablespace **
 
@@ -45,6 +45,19 @@ The storage space is allocated to segments is in the form of Extents. Each Table
 
 
 **oracle database architecture**
+https://docs.oracle.com/cd/E25178_01/server.1111/e25789/memory.htm
+
+
+
+
+
+** Data manipulation language(DML)**
+INSERT
+UPDATE
+DELETE
+MERGE
+
+
 
 
 
